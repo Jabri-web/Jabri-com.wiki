@@ -1,21 +1,20 @@
-Welcome to the Jabri-com wiki!
-# واحة الجبري | Heaven Al-Jabri
+# Welcome to the Jabri-com wiki | مرحباً بك في واحة الجبري
 
-مرحباً بكم في **الويكي الرسمي** لواحة الجبري.
+**واحة الجبري | Heaven Al-Jabri**  
+المرجع الرسمي لأبحاث م/ عبدالله محمد ناصر الجبري
 
 ## 📐 النظريات
-- [نظرية السندباد الموحدة Z+C+A=1](research.html)
-- [الدالة الأم Z(x)](theory-ar.html)
+- [[Z-C-A-Theory|نظرية السندباد الموحدة Z+C+A=1]]
+- [[Z-Function|الدالة الأم Z(x)]]
 
-## 🏛️ التراث اليمني  
-- [صنعاء القديمة](Sanaa.html)
-- [شبام حضرموت](Shibam.html)
-- [سقطرى](Soqatra.html)
+## 🏛️ التراث اليمني
+- [[Sanaa|صنعاء القديمة]]
+- [[Shibam|شبام حضرموت]]
+- [[Soqatra|سقطرى]]
 
 ## 👤 عن الباحث
-**م/ عبدالله محمد ناصر الجبري**  
-باحث مستقل - خريج KFUPM  
+**م/ عبدالله محمد ناصر الجبري** خريج [KFUPM](https://kfupm.edu.sa)  
 [الموقع الرسمي](https://jabri-com.vercel.app) | [GitHub](https://github.com/jabri-web)
 
 ## 📧 التواصل
-jabri62018@gmail.com
+[jabri62018@gmail.com](mailto:jabri62018@gmail.com)
