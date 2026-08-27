@@ -20,4 +20,9 @@
 - [X / Twitter](https://x.com/JabriAbdulla1)
 
 ---
+
+### 📱 التواصل الاجتماعي
+- [GitHub](https://github.com/jabri-web)
+- [X / Twitter](https://x.com/JabriAbdulla1)
+
 **التواصل:** jabri62018@gmail.com
