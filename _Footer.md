@@ -17,3 +17,26 @@
 
 ---
 © 2026 م/ عبدالله محمد ناصر الجبري - جميع الحقوق محفوظة
+
+
+
+---
+
+## 🔗 روابط سريعة
+
+**الأبحاث:** [جميع الأوراق والروابط الرسمية](جميع-الأوراق-والروابط-الرسمية)  
+**الموقع:** [jabri-com.vercel.app](https://jabri-com.vercel.app)
+
+### فوتر واحة الجبري
+**البحث عن الباحث:** 
+[الدالة الأم](https://www.google.com/search?q=الدالة+الأم+Z(x)+نظرية+السندباد+الموحدة) | 
+[Z+C+A=1](https://www.google.com/search?q=Z+%2B+C+%2B+A+%3D+1) | 
+[عبدالله الجبري](https://www.google.com/search?q=مهندس+عبدالله+محمد+ناصر+الجبري)
+
+**الرسمي:** [ORCID](https://orcid.org/0009-0003-3319-3222) | [Zenodo](https://zenodo.org/records/20513840) | [GitHub](https://github.com/jabri-web)
+
+**تواصل:** [البريد](mailto:jabri62018@gmail.com) | [Telegram](https://t.me/Jabri2025)
+
+---
+© 2026 م/ عبدالله محمد ناصر الجبري - جميع الحقوق محفوظة
+
