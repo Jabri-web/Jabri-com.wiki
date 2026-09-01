@@ -1,3 +1,5 @@
+---
+
 # فوتر واحة الجبري
 
 ### 🔍 البحث عن الباحث
@@ -6,39 +8,35 @@
 - [Z+C+A=1](https://www.google.com/search?q=Z+%2B+C+%2B+A+%3D+1)
 - [عبدالله الجبري](https://www.google.com/search?q=مهندس+عبدالله+محمد+ناصر+الجبري)
 
-### الروابط الرسمية
-<li><a href="https://wikibin.org/articles/abdulla-mohammed-nasser-al-jabri.html" target="_blank" rel="noopener" style="color:#6ae3ff;text-decoration:none;display:flex;align-items:center;gap:5px;">📖 <span class="txt" data-ar="Wikibin" data-en="Wikibin">Wikibin</span></a></li>
-**أكاديمي:** [ORCID](https://orcid.org/0009-0003-3319-3222) | [Zenodo](https://zenodo.org/records/20513840) | [Overleaf](https://overleaf.com) | [Colab](https://colab.research.google.com)
+### 🌐 الروابط الرسمية
 
-**تطوير:** [GitHub](https://github.com/jabri-web) | [Wikipedia](https://en.wikipedia.org/wiki/User:Jabri2026)
+**أكاديمي:** 
+[ORCID](https://orcid.org/0009-0003-3319-3222) | 
+[Zenodo](https://zenodo.org/records/20513840) | 
+[Overleaf](https://overleaf.com) | 
+[Colab](https://colab.research.google.com)
 
-**تواصل:** [Facebook](https://www.facebook.com/share/p/1CvCG9xehw/) | [Instagram](https://www.instagram.com/reel/Da5zRhypJlo/) | [Telegram](https://t.me/Jabri2025) | [LinkedIn](https://ye.linkedin.com/in/abdulla-al-jabri-bb545830b)
+**تطوير وتوثيق:** 
+[GitHub](https://github.com/jabri-web) | 
+[Wikipedia](https://en.wikipedia.org/wiki/User:Jabri2026) | 
+[Wikibin](https://wikibin.org/articles/abdulla-mohammed-nasser-al-jabri.html)
 
+**تواصل:** 
+[Facebook](https://www.facebook.com/share/p/1CvCG9xehw/) | 
+[Instagram](https://www.instagram.com/reel/Da5zRhypJlo/) | 
+[Telegram](https://t.me/Jabri2025) | 
+[LinkedIn](https://ye.linkedin.com/in/abdulla-al-jabri-bb545830b) | 
+[WhatsApp](https://chat.whatsapp.com/Haty83AA1eTKGLLXUL7QCK)
 
-<li><a href="https://wikibin.org/articles/abdulla-mohammed-nasser-al-jabri.html" target="_blank" rel="noopener" style="color:#6ae3ff;text-decoration:none;display:flex;align-items:center;gap:5px;">📖 <span class="txt" data-ar="Wikibin" data-en="Wikibin">Wikibin</span></a></li>
+**الموقع:** 
+[البريد](mailto:jabri62018@gmail.com) | 
+[C.V](/Author-cv.html) | 
+[خارطة الموقع](/sitemap.xml) | 
+[الموقع الرسمي](https://jabri-com.vercel.app)
 
-
-**الموقع:** [Email](mailto:jabri62018@gmail.com) | [C.V](/Author-cv.html) | [خارطة الموقع](/sitemap.xml)
-
----
-© 2026 م/ عبدالله محمد ناصر الجبري - جميع الحقوق محفوظة
-
-
-## 🔗 روابط سريعة
-
-**الأبحاث:** [جميع الأوراق والروابط الرسمية](جميع-الأوراق-والروابط-الرسمية)  
-**الموقع:** [jabri-com.vercel.app](https://jabri-com.vercel.app)
-
-### فوتر واحة الجبري
-**البحث عن الباحث:** 
-[الدالة الأم](https://www.google.com/search?q=الدالة+الأم+Z(x)+نظرية+السندباد+الموحدة) | 
-[Z+C+A=1](https://www.google.com/search?q=Z+%2B+C+%2B+A+%3D+1) | 
-[عبدالله الجبري](https://www.google.com/search?q=مهندس+عبدالله+محمد+ناصر+الجبري)
-
-**الرسمي:** [ORCID](https://orcid.org/0009-0003-3319-3222) | [Zenodo](https://zenodo.org/records/20513840) | [GitHub](https://github.com/jabri-web)
-
-**تواصل:** [البريد](mailto:jabri62018@gmail.com) | [Telegram](https://t.me/Jabri2025)
+### 🔗 روابط سريعة
+- [جميع الأوراق والروابط الرسمية](جميع-الأوراق-والروابط-الرسمية)
+- [عن الباحث](/about.html)
 
 ---
 © 2026 م/ عبدالله محمد ناصر الجبري - جميع الحقوق محفوظة
-
