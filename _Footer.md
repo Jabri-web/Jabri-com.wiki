@@ -7,6 +7,7 @@
 - [عبدالله الجبري](https://www.google.com/search?q=مهندس+عبدالله+محمد+ناصر+الجبري)
 
 ### الروابط الرسمية
+<li><a href="https://wikibin.org/articles/abdulla-mohammed-nasser-al-jabri.html" target="_blank" rel="noopener" style="color:#6ae3ff;text-decoration:none;display:flex;align-items:center;gap:5px;">📖 <span class="txt" data-ar="Wikibin" data-en="Wikibin">Wikibin</span></a></li>
 **أكاديمي:** [ORCID](https://orcid.org/0009-0003-3319-3222) | [Zenodo](https://zenodo.org/records/20513840) | [Overleaf](https://overleaf.com) | [Colab](https://colab.research.google.com)
 
 **تطوير:** [GitHub](https://github.com/jabri-web) | [Wikipedia](https://en.wikipedia.org/wiki/User:Jabri2026)
