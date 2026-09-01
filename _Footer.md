@@ -13,6 +13,10 @@
 
 **تواصل:** [Facebook](https://www.facebook.com/share/p/1CvCG9xehw/) | [Instagram](https://www.instagram.com/reel/Da5zRhypJlo/) | [Telegram](https://t.me/Jabri2025) | [LinkedIn](https://ye.linkedin.com/in/abdulla-al-jabri-bb545830b)
 
+
+<li><a href="https://wikibin.org/articles/abdulla-mohammed-nasser-al-jabri.html" target="_blank" rel="noopener" style="color:#6ae3ff;text-decoration:none;display:flex;align-items:center;gap:5px;">📖 <span class="txt" data-ar="Wikibin" data-en="Wikibin">Wikibin</span></a></li>
+
+
 **الموقع:** [Email](mailto:jabri62018@gmail.com) | [C.V](/Author-cv.html) | [خارطة الموقع](/sitemap.xml)
 
 ---
